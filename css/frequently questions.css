@@ -1,0 +1,287 @@
+/* --- ملف تنسيق صفحة الأسئلة الشائعة (faq.css) --- */
+
+:root {
+    --primary-dark: #072a20;
+    --primary-main: #0c3a2f;
+    --bg-light: #f4f7f6;
+    --text-muted: #555555;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-light);
+    direction: rtl;
+    color: #333;
+}
+
+/* --- الهيدر وشريط التنقل --- */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(3, 88, 45, 0.15);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 20px;
+    box-sizing: border-box;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #2b2b2b;
+    font-size: 15px;
+    font-weight: 600;
+    transition: color 0.25s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--primary-dark);
+}
+
+.header-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-nav {
+    display: inline-block;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    border: 1px solid var(--primary-dark);
+    padding: 14px 35px;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-main);
+    border-color: var(--primary-main);
+    box-shadow: 0 4px 10px rgba(6, 38, 29, 0.15);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--primary-dark);
+    border: 1px solid #b5c4c1;
+}
+
+.btn-secondary:hover {
+    background-color: var(--bg-light);
+    border-color: var(--primary-dark);
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 40px;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.section-title {
+    font-size: 38px;
+    color: var(--primary-dark);
+    margin: 10px 0 0 0;
+    font-weight: bold;
+}
+
+.badge-text {
+    color: var(--primary-main);
+    font-weight: bold;
+    font-size: 22px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* --- قسم الأسئلة الشائعة --- */
+.faq-section {
+    background-color: var(--bg-light);
+    padding: 80px 20px;
+}
+
+.faq-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-title-area {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.search-box-container {
+    max-width: 500px;
+    margin: 0 auto 35px auto;
+    position: relative;
+}
+
+#faq-search {
+    width: 100%;
+    padding: 14px 25px;
+    font-size: 15px;
+    border: 1px solid #b5c4c1;
+    border-radius: 30px;
+    outline: none;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(5, 72, 41, 0.48);
+    transition: all 0.3s ease;
+    direction: rtl;
+}
+
+#faq-search:focus {
+    border-color: var(--primary-main);
+    box-shadow: 0 4px 12px rgba(12, 58, 47, 0.12);
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.faq-item {
+    background-color: #ffffff;
+    border: 1px solid #edf2f1;
+    border-radius: 12px;
+    padding: 22px 28px;
+    box-shadow: 0 4px 10px rgba(5, 72, 41, 0.438);
+}
+
+.faq-question {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-dark);
+    margin: 0 0 12px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.faq-question::before {
+    content: "✦";
+    color: var(--primary-main);
+    font-size: 14px;
+}
+
+.faq-answer {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin: 0;
+    padding-right: 18px;
+}
+
+/* --- التذييل (Footer) --- */
+.main-footer {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+    padding: 60px 20px 20px;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 40px;
+}
+
+.footer-col h4 {
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 20px 0;
+    color: #ffffff;
+}
+
+.footer-col p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.7);
+    margin: 0 0 20px 0;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-col ul a:hover {
+    color: #ffffff;
+}
+
+.social-links {
+    display: flex;
+    gap: 10px;
+}
+
+.social-icon {
+    width: 35px;
+    height: 35px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.social-icon:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 20px auto 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.5);
+}
