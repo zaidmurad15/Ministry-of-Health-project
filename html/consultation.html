@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>إستشارات طبية</title>
+    <link rel="stylesheet" href="../css/consultation.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="doctors.html">الأطباء</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="frequently questions.html">الأسئلة الشائعة</a></li>
+          <li><a href="Medical advice.html">نصائح طبية</a></li>
+        </ul>
+
+        <div class="header-buttons">
+          <a href="contact.html" class="btn-nav btn-secondary">تواصل معنا</a>
+          <a href="booking.html" class="btn-nav btn-primary">احجز موعد</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="consultation-page">
+      <div class="page-title-area">
+        <h2>استشر طبيباً عن بُعد</h2>
+        <p>احصل على استشارة طبية موثوقة من أطبائنا الأخصائيين وأنت في منزلك</p>
+      </div>
+
+      <div class="consultation-type-grid">
+        <label class="type-card">
+          <input type="radio" name="consultation_type" value="chat" />
+          <div class="card-content">
+            <div class="type-icon"></div>
+            <h3>استشارة نصية / كتابية</h3>
+            <p>
+              محادثة كتابية مع إمكانية إرسال الرسائل الصوتية والحصول على التقرير
+              الطبي
+            </p>
+          </div>
+        </label>
+      </div>
+
+      <div class="consultation-card">
+        <form action="#" method="POST" class="consultation-form">
+          <div class="form-section">
+            <h3 class="section-title">بيانات الاستشارة</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="consult-dept">التخصص المطلوب</label>
+                <select id="consult-dept" name="consult-dept" required>
+                  <option value="" disabled selected>اختر التخصص...</option>
+                  <option value="general">طب عام / أسرة</option>
+                  <option value="pediatrics">طب الأطفال</option>
+                  <option value="dermatology">الجلدية</option>
+                  <option value="psychiatry">الطب النفسي والاستشارات</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="patient-phone">رقم التواصل</label>
+                <input
+                  type="tel"
+                  id="patient-phone"
+                  name="patient-phone"
+                  placeholder="09xxxxxxxx"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="symptoms">شرح الحالة والأعراض</label>
+              <textarea
+                id="symptoms"
+                name="symptoms"
+                rows="4"
+                placeholder="اشرح ما تشعر به أو الاستفسار الطبي بالتفصيل..."
+                required
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="section-title">إرفاق التقارير والتحاليل (اختياري)</h3>
+
+            <div class="drop-zone">
+              <input
+                type="file"
+                id="file-upload"
+                class="drop-zone-input"
+                multiple
+                accept="image/*,.pdf"
+              />
+              <div class="drop-zone-content">
+                <div class="upload-icon">📁</div>
+                <p class="drop-zone-text">
+                  اسحب وإسقط الملفات هنا أو <span>تصفح جهازك</span>
+                </p>
+                <span class="file-hint"
+                  >يمكنك رفع صور الأشعة، التحاليل الطبية، أو التقارير (PDF, JPG,
+                  PNG)</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit-consult">
+            متابعة لتأكيد الاستشارة
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-grid">
+        <div class="footer-col" id="about">
+          <h4>وزارة الصحة او اسم المركز الصحي</h4>
+          <p>
+            رعاية صحية شاملة بلمسة إنسانية. نضع راحتك وسلامتك في مقدمة أولوياتنا
+            كل يوم عبر تقديم أفضل الاستشارات الطبية.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">w</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="doctors.html">الأطباء</a></li>
+            <li><a href="booking.html">حجز موعد</a></li>
+            <li><a href="frequently questions.html"> الأسئلة الشائعة</a></li>
+            <li><a href="consultation.htm"> إستشارات طبية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>الخدمات</h4>
+          <ul>
+            <li>استشارات طبية</li>
+            <li>فحوصات ومختبر</li>
+            <li>أشعة وتصوير</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <p>+963000000</p>
+          <p>moh@aaaa.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>تصميم مصنوع بعناية من أجل صحتك.</span>
+        <span>&copy; 2026جميع الحقوق محفوظة.</span>
+      </div>
+    </footer>
+  </body>
+</html>

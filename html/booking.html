@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حجز المواعيد</title>
+    <link rel="stylesheet" href="../css/booking.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="doctors.html">الأطباء</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="frequently questions.html">الأسئلة الشائعة</a></li>
+          <li><a href="Medical advice.html">نصائح طبية</a></li>
+          <li><a href="consultation.html">إستشارات طبية</a></li>
+        </ul>
+
+        <div class="header-buttons">
+          <a href="contact.html" class="btn-nav btn-secondary">تواصل معنا</a>
+          <a href="booking.html" class="btn-nav btn-primary">احجز موعد</a>
+        </div>
+      </nav>
+    </header>
+    
+    <main class="booking-page">
+      <div class="page-title-area">
+        <h2>حجز موعد جديد</h2>
+        <p>
+          قم بإكمال الخطوات البسيطة التالية لتأكيد موعدك الطبي معنا بكل سهولة
+        </p>
+      </div>
+
+      <div class="steps-container">
+        <div class="step-item">
+          <div class="step-number">1</div>
+          <div class="step-label">اختيار التخصص</div>
+        </div>
+        <div class="step-line"></div>
+
+        <div class="step-item">
+          <div class="step-number">2</div>
+          <div class="step-label">الطبيب والوقت</div>
+        </div>
+        <div class="step-line"></div>
+
+        <div class="step-item">
+          <div class="step-number">3</div>
+          <div class="step-label">تأكيد البيانات</div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <form action="#" method="POST" class="booking-form">
+          
+          <div class="form-section">
+            <h3 class="section-title">1. حدد القسم والفرع</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="department">التخصص الطبي</label>
+                <select id="department" name="department" required>
+                  <option value="" disabled selected>اختر التخصص...</option>
+                  <option value="cardiology">طب وجراحة القلب</option>
+                  <option value="dentistry">طب الأسنان</option>
+                  <option value="dermatology">الجلدية والتجميل</option>
+                  <option value="pediatrics">طب الأطفال</option>
+                  <option value="orthopedics">العظام والمفاصل</option>
+                  <option value="orthopedics">......</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="branch">الفرع / المركز</label>
+                <select id="branch" name="branch" required>
+                  <option value="" disabled selected>اختر الفرع...</option>
+                  <option value="damascus">فرع دمشق الرئيسي</option>
+                  <option value="central">المستوصف المركزي</option>
+                  <option value="central">......</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="section-title">2. اختيار الطبيب وموعد الزيارة</h3>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="doctor">الطبيب المعالج</label>
+                <select id="doctor" name="doctor" required>
+                  <option value="" disabled selected>اختر الطبيب...</option>
+                  <option value="dr1">د. أحمد السعيد - استشاري قلب</option>
+                  <option value="dr2">د. سارة الحلبي - أخصائية جلدية</option>
+                  <option value="dr3">د. محمد القاسم - أخصائي عظام</option>
+                  <option value="dr3">.....</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="booking-date">تاريخ الموعد</label>
+                <input
+                  type="date"
+                  id="booking-date"
+                  name="booking-date"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="time-slots-container">
+              <label class="slots-label">الساعات المتاحة:</label>
+              <div class="slots-grid">
+                <label class="slot-btn">
+                  <input
+                    type="radio"
+                    name="time_slot"
+                    value="09:00 AM"
+                    required
+                  />
+                  <span>09:00 AM</span>
+                </label>
+                <label class="slot-btn">
+                  <input type="radio" name="time_slot" value="10:00 AM" />
+                  <span>10:00 AM</span>
+                </label>
+                <label class="slot-btn">
+                  <input type="radio" name="time_slot" value="11:30 AM" />
+                  <span>11:30 AM</span>
+                </label>
+                <label class="slot-btn disabled">
+                  <input
+                    type="radio"
+                    name="time_slot"
+                    value="01:00 PM"
+                    disabled
+                  />
+                  <span>01:00 PM</span>
+                </label>
+                <label class="slot-btn">
+                  <input type="radio" name="time_slot" value="02:30 PM" />
+                  <span>02:30 PM</span>
+                </label>
+                <label class="slot-btn">
+                  <input type="radio" name="time_slot" value="04:00 PM" />
+                  <span>04:00 PM</span>
+                </label>
+                <label class="slot-btn">
+                  <input type="radio" name="time_slot" value="05:30 PM" />
+                  <span>05:30 PM</span>
+                </label>
+                <label class="slot-btn">
+                  <input type="radio" name="time_slot" value="07:00 PM" />
+                  <span>07:00 PM</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h3 class="section-title">3. بيانات المريض شخصياً</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="patient-name">الاسم الكامل</label>
+                <input
+                  type="text"
+                  id="patient-name"
+                  name="patient-name"
+                  placeholder="أدخل اسمك الثلاثي"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="patient-phone">رقم الهاتف</label>
+                <input
+                  type="tel"
+                  id="patient-phone"
+                  name="patient-phone"
+                  placeholder="09xxxxxxxx"
+                  required
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="notes">ملاحظات إضافية أو أعراض (اختياري)</label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                placeholder="اكتب أي معلومات تود إطلاع الطبيب عليها قبل الزيارة..."
+              ></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit-booking">
+            تأكيد حجز الموعد
+          </button>
+        </form>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-grid">
+        <div class="footer-col" id="about">
+          <h4>وزارة الصحة او اسم المركز الصحي</h4>
+          <p>
+            رعاية صحية شاملة بلمسة إنسانية. نضع راحتك وسلامتك في مقدمة أولوياتنا
+            كل يوم عبر تقديم أفضل الاستشارات الطبية.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">w</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="doctors.html">الأطباء</a></li>
+            <li><a href="booking.html">حجز موعد</a></li>
+            <li><a href="frequently questions.html"> الأسئلة الشائعة</a></li>
+            <li><a href="consultation.htm"> إستشارات طبية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>الخدمات</h4>
+          <ul>
+            <li>استشارات طبية</li>
+            <li>فحوصات ومختبر</li>
+            <li>أشعة وتصوير</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <p>+963000000</p>
+          <p>moh@aaaa.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>تصميم مصنوع بعناية من أجل صحتك.</span>
+        <span>&copy; 2026 جميع الحقوق محفوظة.</span>
+      </div>
+    </footer>
+  </body>
+</html>

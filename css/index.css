@@ -1,8 +1,7 @@
-
 :root {
     --primary-dark: #072a20;
     --primary-main: #0c3a2f;
-    --bg-light: #f4f7f6;
+    --bg-light: #eaeeed;
     --text-muted: #555555;
 }
 
@@ -87,7 +86,7 @@ body {
 }
 
 .btn-secondary {
-    background-color: transparent;
+    
     color: var(--primary-dark);
     border: 1px solid #b5c4c1;
 }
@@ -198,8 +197,6 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 30px;
     margin: 60px 20px 60px 20px;
-
-
 }
 
 .doctor-card {
@@ -242,8 +239,6 @@ body {
     font-weight: 600;
     margin: 0 0 12px 0;
 }
-
-
 
 .main-footer {
     background-color: var(--primary-dark);

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تواصل معنا</title>
+    <link rel="stylesheet" href="../css/contact.css" />
+  </head>
+  <body>
+    <header class="main-header">
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">الرئيسية</a></li>
+          <li><a href="doctors.html">الأطباء</a></li>
+          <li><a href="about.html">من نحن</a></li>
+          <li><a href="frequently questions.html">الأسئلة الشائعة</a></li>
+          <li><a href="Medical advice.html">نصائح طبية</a></li>
+          <li><a href="consultation.html">إستشارات طبية</a></li>
+        </ul>
+
+        <div class="header-buttons">
+          <a href="booking.html" class="btn-nav btn-primary">احجز موعد</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="contact-page">
+      <div class="page-title-area">
+        <h2>نحن هنا لخدمتك دائماً</h2>
+        <p>
+          يمكنك التواصل معنا عبر القنوات السريعة أو تعبئة النموذج وسنعاود
+          الاتصال بك بأسرع وقت
+        </p>
+      </div>
+
+      <section class="quick-contact-grid">
+        <div class="quick-card">
+          <div class="card-icon">🚨</div>
+          <h3>قسم الطوارئ 24/7</h3>
+          <p>
+            جاهزون لاستقبال الحالات الحرجة طوال أيام الأسبوع وعلى مدار الساعة
+          </p>
+          <a href="tel:920000000" class="quick-phone">+96300000</a>
+        </div>
+
+        <div class="quick-card">
+          <div class="card-icon">🎧</div>
+          <h3>الدعم الفني والخدمات</h3>
+          <p>للمساعدة في الحجوزات الرقمية واستلام التقارير والنتائج الطبية</p>
+          <a href="tel:0112223335" class="quick-phone">+96300000</a>
+        </div>
+      </section>
+
+      <div class="contact-main-grid">
+        <section class="contact-form-card">
+          <h3>أرسل لنا رسالة</h3>
+          <form action="#" method="POST" class="contact-form">
+            <div class="form-group">
+              <label for="fullname">الاسم الكامل</label>
+              <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                placeholder="أدخل اسمك الثلاثي"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">رقم الهاتف</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="05xxxxxxxx"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="example@domain.com"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">سبب التواصل</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>اختر سبب التواصل...</option>
+                <option value="general">استفسار عام</option>
+                <option value="insurance">استفسار عن التأمين الطبي</option>
+                <option value="feedback">ملاحظات أو اقتراحات</option>
+                <option value="complaint">تقديم شكوى</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">نص الرسالة</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="اكتب تفاصيل استفسارك هنا..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">إرسال الرسالة</button>
+          </form>
+        </section>
+
+        <section class="location-card">
+          <h3>عناوين المشافي و المستوصفات</h3>
+
+          <!-- خريطة Google التفاعلية -->
+          <div class="map-preview">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d53200.0!2d36.2750!3d33.5138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1z2YXYtNin2YHZiCDZiNmF2LPYqtmI2LXYp9iqINmB2Yog2K_Zhdi02YI!5e0!3m2!1sar!2s!4v1710000000000!5m2!1sar!2s"
+              width="100%"
+              height="220"
+              style="border: 0; border-radius: 12px"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+
+          <!-- أزرار الإجراءات المباشرة -->
+          <div class="location-actions">
+            <a
+              href="https://maps.google.com"
+              target="_blank"
+              class="btn-action btn-maps"
+            >
+              فتح في Google Maps</a
+            >
+            <a href="tel:920000000" class="btn-action btn-call"> اتصال مباشر</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="main-footer">
+      <div class="footer-grid">
+        <div class="footer-col" id="about">
+          <h4>وزارة الصحة او اسم المركز الصحي</h4>
+          <p>
+            رعاية صحية شاملة بلمسة إنسانية. نضع راحتك وسلامتك في مقدمة أولوياتنا
+            كل يوم عبر تقديم أفضل الاستشارات الطبية.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">w</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="doctors.html">الأطباء</a></li>
+            <li><a href="booking.html">حجز موعد</a></li>
+            <li><a href="frequently questions.html"> الأسئلة الشائعة</a></li>
+            <li><a href="consultation.htm"> إستشارات طبية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>الخدمات</h4>
+          <ul>
+            <li>استشارات طبية</li>
+            <li>فحوصات ومختبر</li>
+            <li>أشعة وتصوير</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل</h4>
+          <p>+963000000</p>
+          <p>moh@aaaa.com</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>تصميم مصنوع بعناية من أجل صحتك.</span>
+        <span>&copy; 2026جميع الحقوق محفوظة.</span>
+      </div>
+    </footer>
+  </body>
+</html>
